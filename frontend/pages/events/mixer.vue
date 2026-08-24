@@ -8,7 +8,7 @@
       <p class="mb-4">Join <strong class="text-indigo-300">CCSO</strong> in partnership with the <strong class="text-indigo-300">College of IST</strong> for a relaxed, post-career fair event designed to help students network with industry leaders in a casual environment.</p>
 
       <div class="bg-black/50 border-2 border-blue-600 rounded-md p-6 my-8">
-        <p class="mb-4"><strong class="text-indigo-300">Date:</strong> Monday, September 9, 2025</p>
+        <p class="mb-4"><strong class="text-indigo-300">Date:</strong> Monday, September 15, 2026</p>
         <p class="mb-4"><strong class="text-indigo-300">Time:</strong> 4:00 PM to 6:00 PM</p>
         <p class="mb-4"><strong class="text-indigo-300">Location:</strong> Lions Lair Lounge (008), HUB-Robeson Center</p>
         <p class="mb-0"><strong class="text-indigo-300">Refreshments:</strong> Light food and drinks provided</p>
@@ -25,7 +25,7 @@
 
       <p class="mb-4">
         <a 
-          href="https://pennstate-csm.symplicity.com/events/ist_connectFA25/overview" 
+          href="https://pennstate-csm.symplicity.com/events/6188bbe30fcad77700e62b792d987925/employers" 
           target="_blank"
           rel="noopener noreferrer"
           class="text-indigo-300 font-bold underline hover:text-white transition-colors duration-300"
