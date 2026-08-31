@@ -8,7 +8,7 @@
       <p class="mb-4">Join <strong class="text-indigo-300">CCSO</strong> in partnership with the <strong class="text-indigo-300">College of IST</strong> for a relaxed, post-career fair event designed to help students network with industry leaders in a casual environment.</p>
 
       <div class="bg-black/50 border-2 border-blue-600 rounded-md p-6 my-8">
-        <p class="mb-4"><strong class="text-indigo-300">Date:</strong> Monday, September 15, 2026</p>
+        <p class="mb-4"><strong class="text-indigo-300">Date:</strong> Tuesday, September 15, 2026</p>
         <p class="mb-4"><strong class="text-indigo-300">Time:</strong> 4:00 PM to 6:00 PM</p>
         <p class="mb-4"><strong class="text-indigo-300">Location:</strong> Lions Lair Lounge (008), HUB-Robeson Center</p>
         <p class="mb-0"><strong class="text-indigo-300">Refreshments:</strong> Light food and drinks provided</p>
