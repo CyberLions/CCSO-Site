@@ -35,6 +35,17 @@
       </p>
 
       <p class="mb-4">
+        <a
+          href="https://discover.psu.edu/event/12538446"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-indigo-300 font-bold underline hover:text-white transition-colors duration-300"
+        >
+          Sign Up Here!
+        </a>
+      </p>
+
+      <p class="mb-4">
         We hope to see you there!<br>
         — <em class="text-gray-300">CCSO Executive Board</em>
       </p>
