@@ -1,6 +1,12 @@
 <template>
   <div class="mixer-page min-h-screen">
     <div class="max-w-5xl mx-auto p-6 px-4 text-white text-lg leading-relaxed">
+      <img
+        src="https://cms.psuccso.org/uploads/Cyber_Mixer_Discover_197d64c7b7.jpg"
+        alt="Cyber Networking Mixer"
+        class="w-full rounded-md mb-8"
+      >
+
       <h2 class="section-title">&lt;Cyber Networking Mixer/&gt;</h2>
 
       <p class="mb-4">Looking to connect with professionals in the Cyber Security Industry?</p>
