@@ -112,10 +112,12 @@ export async function strapiRequest(endpoint, options = {}) {
   }
 
   const url = buildStrapiUrl(endpoint)
+  // Public content is readable by Strapi's Public role; no token is shipped to browsers.
+  const token = await getStrapiToken()
   const defaultHeaders = {
     'Content-Type': 'application/json',
     Accept: 'application/json',
-    Authorization: `Bearer ${await getStrapiToken()}`,
+    ...(token && { Authorization: `Bearer ${token}` }),
   }
   
   const config = {

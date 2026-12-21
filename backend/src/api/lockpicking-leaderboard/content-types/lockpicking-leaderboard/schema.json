@@ -17,7 +17,8 @@
     },
     "email": {
       "type": "string",
-      "required": true
+      "required": true,
+      "private": true
     },
     "time": {
       "type": "integer",
